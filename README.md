@@ -1,6 +1,9 @@
 # Olá, me chamo Suzana ! 
 ## Bem vindo ao meu perfil GitHub 👋    
 
+
+![til](https://tenor.com/view/cat-gif-7744725315901392201)
+
 ### Ferramentas e Tecnologias
 <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40"/>
 
